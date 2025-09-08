@@ -1,0 +1,25 @@
+# Ignore Terraform provider plugins and related files
+.terraform/
+.terraform.lock.hcl
+
+# Ignore Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Ignore crash logs
+crash.log
+
+# Ignore override and backup files
+*.tfvars
+*.tfvars.json
+*.tfplan
+*.backup
+
+# Ignore sensitive files
+secret.tfvars
+
+# Ignore core dumps
+*.core
+
+# Ignore local config files
+terraform.rc
